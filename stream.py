@@ -12,9 +12,9 @@ import tensorflow as tf
 from ultralytics import YOLO
 
 
-yolo_path = '/Users/raky/Documents/M2 Health AI/Project/codev2/checkpoints/best.pt'
-cnn_path = '/Users/raky/Documents/M2 Health AI/Project/codev2/checkpoints/cnn.keras'
-yolo_result_path = '/Users/raky/Documents/M2 Health AI/Project/codev2/data/test_cnn'
+yolo_path = 'checkpoints/best.pt'
+cnn_path = 'checkpoints/cnn.keras'
+yolo_result_path = 'data/test_cnn'
 
 st.set_page_config(page_title='Sickle Cell Prediction', layout="wide")
 
